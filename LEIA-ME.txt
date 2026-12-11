@@ -1,0 +1,25 @@
+NOVIX MAIL - INSTALACAO NO GITHUB PAGES
+
+O QUE ESTE ARQUIVO FAZ
+Cria uma página Novix Mail com atalhos para abrir os sites oficiais do Gmail, Outlook, Yahoo Mail e Zoho Mail.
+
+IMPORTANTE
+- O login acontece diretamente no site oficial de cada provedor.
+- Esta página não recebe, lê, envia nem armazena mensagens.
+- A interface da caixa de entrada continua sendo a do Gmail, Outlook, Yahoo ou Zoho.
+- Não digite sua senha em formulários criados pela Novix; use somente as páginas oficiais abertas pelos botões.
+- "Zorro Mail" foi interpretado como "Zoho Mail". Se você quis dizer outro serviço, será necessário confirmar o nome/endereço oficial.
+
+COMO COLOCAR NO GITHUB PELO CELULAR
+1. Baixe e extraia o arquivo ZIP.
+2. No repositório do seu site, abra a área de Código.
+3. Crie uma pasta chamada novix-mail.
+4. Dentro dela, envie o arquivo index.html que está na pasta Novix-Mail.
+5. Salve/registre as alterações (Commit).
+6. Depois que o GitHub Pages atualizar, o endereço será:
+   https://SEU-USUARIO.github.io/NOME-DO-REPOSITORIO/novix-mail/
+
+Troque SEU-USUARIO e NOME-DO-REPOSITORIO pelos dados reais do seu site.
+
+Para colocar um botão na página principal da Novix, use um link para:
+novix-mail/
